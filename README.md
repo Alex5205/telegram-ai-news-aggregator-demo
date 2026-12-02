@@ -2,7 +2,8 @@
 
 > **Lightweight, zero-maintenance Python pipeline** that monitors RSS feeds, filters by topic & keywords, deduplicates via SQLite, rewrites/summarizes with `GPT-4o-mini`, sanitizes Telegram HTML tags, and publishes automatically 24/7 for **~\$5–\$7/month**.
 
-🇬🇧 **[Get the Complete Turnkey Source Code & VPS Setup Guide (EN)](https://boosty.to)**  
+🇬🇧 **Get the Complete Turnkey Source Code & VPS Setup Guide (EN):** [Download via Boosty](https://boosty.to) | [Alternative Checkout via Lava.top](https://lava.top)
+ 
 🇷🇺 **[Скачать готовый коробочный скрипт + инструкцию запуска на VPS (RU)](https://boosty.to)**
 
 ---
@@ -77,7 +78,8 @@ MAX_POSTS_PER_CYCLE=2
 
 ## 🚀 Download the Complete Archive
 
-* 🌍 **International (USD / EUR / Card)**: [Get Full Python Kit on Boosty (EN)](https://boosty.to)
+* 🌍 **International (USD / EUR / Card)**: [Get Full Python Kit on Boosty (EN)](https://boosty.to) or [Buy via Lava.top (Mirror)](https://lava.top)
+
 * 🇷🇺 **Для пользователей из РФ (Карты РФ / СБП)**: [Получить готовый комплект на Boosty (RU)](https://boosty.to)
 
 ---
